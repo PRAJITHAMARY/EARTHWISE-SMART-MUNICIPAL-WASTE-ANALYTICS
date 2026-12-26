@@ -26,7 +26,7 @@
 
 <div align="center">
 
-<img src="earthwise-dashboard" width="100%" alt="EarthWise Smart Municipal Waste Analytics Dashboard"/>
+<img src="Smart Municipal Waste Analytics Dashboard.png" width="100%" alt="EarthWise Smart Municipal Waste Analytics Dashboard"/>
 
 **EarthWise | Municipal Waste Analytics & Model Performance Dashboard**
 
@@ -151,13 +151,17 @@ By combining data preprocessing, exploratory analysis, feature engineering, stat
 
 # 🤖 MACHINE LEARNING MODELS
 
-Three separate regression models were selected for the three prediction targets.
+<div align="center">
 
+Three separate regression models were selected for the three prediction targets.
+          
 | Prediction Target | Selected Algorithm |
 |---|---|
 | TC | Random Forest Regressor |
 | SOR | Extra Trees Regressor |
 | Finance | Random Forest Regressor |
+
+</div>
 
 ### Final Model Performance
 
